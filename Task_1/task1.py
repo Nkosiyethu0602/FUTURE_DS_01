@@ -6,6 +6,7 @@ print(df.head())
 
 
 df['Order Date'] = pd.to_datetime(df['Order Date'])
+df['Ship Date'] = pd.to_datetime(df['Ship Date'])
 print(df.isnull().sum())
 
 
